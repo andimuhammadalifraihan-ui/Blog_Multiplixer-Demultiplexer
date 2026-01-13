@@ -1,0 +1,113 @@
+/**
+ * ===== Global =====
+ *
+ * @format
+ */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #2c3e50;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* ===== Navigasi ===== */
+nav {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #1abc9c;
+}
+
+/* ===== Konten ===== */
+main {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+/* ===== Tabel ===== */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background-color: #ffffff;
+}
+
+th {
+  background-color: #2c3e50;
+  color: #ffffff;
+}
+
+table,
+th,
+td {
+  border: 1px solid #000000;
+  padding: 10px;
+  text-align: center;
+}
+
+/* ===== Gambar ===== */
+img {
+  display: block;
+  margin: 15px auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  color: #555;
+}
+
+/* ===== Layout agar footer selalu di bawah ===== */
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===== Konten Utama ===== */
+main {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 5px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #2c3e50; /* sama dengan header */
+  color: #ffffff;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 14px;
+}
